@@ -1,0 +1,10 @@
+sku,nama_barang,kategori,stok,harga_satuan
+BRG-001,Router WiFi 6,Jaringan,15,450000
+BRG-002,Kabel LAN Cat6 10m,Jaringan,5,75000
+BRG-003,Mouse Wireless,Aksesoris,0,120000
+BRG-001,Router WiFi 6 (Duplikat),Jaringan,15,450000
+BRG-004,SSD NVMe 512GB,Penyimpanan,4,650000
+BRG-005,Keyboard Mechanical,Aksesoris,22,350000
+BRG-NEG,Barang Stok Negatif,Aksesoris,-5,100000
+BRG-FMT,Barang Harga Huruf,Aksesoris,10,abc
+BRG-CUT,Baris Terpotong

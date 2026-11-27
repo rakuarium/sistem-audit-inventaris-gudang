@@ -1,0 +1,77 @@
+{
+    "ringkasan": {
+        "total_jenis_sku": 5,
+        "total_fisik_unit": 46,
+        "total_valuasi_aset": 17425000.0,
+        "jumlah_kategori": 3,
+        "jumlah_item_kritis": 3
+    },
+    "valuasi_per_kategori": {
+        "Aksesoris": 7700000.0,
+        "Jaringan": 7125000.0,
+        "Penyimpanan": 2600000.0
+    },
+    "daftar_restock_kritis": [
+        {
+            "sku": "BRG-002",
+            "nama_barang": "Kabel LAN Cat6 10m",
+            "kategori": "Jaringan",
+            "stok": 5,
+            "harga_satuan": 75000.0,
+            "status_stok": "KRITIS"
+        },
+        {
+            "sku": "BRG-003",
+            "nama_barang": "Mouse Wireless",
+            "kategori": "Aksesoris",
+            "stok": 0,
+            "harga_satuan": 120000.0,
+            "status_stok": "HABIS"
+        },
+        {
+            "sku": "BRG-004",
+            "nama_barang": "SSD NVMe 512GB",
+            "kategori": "Penyimpanan",
+            "stok": 4,
+            "harga_satuan": 650000.0,
+            "status_stok": "KRITIS"
+        }
+    ],
+    "data_bersih": [
+        {
+            "sku": "BRG-001",
+            "nama_barang": "Router WiFi 6",
+            "kategori": "Jaringan",
+            "stok": 15,
+            "harga_satuan": 450000.0
+        },
+        {
+            "sku": "BRG-002",
+            "nama_barang": "Kabel LAN Cat6 10m",
+            "kategori": "Jaringan",
+            "stok": 5,
+            "harga_satuan": 75000.0
+        },
+        {
+            "sku": "BRG-003",
+            "nama_barang": "Mouse Wireless",
+            "kategori": "Aksesoris",
+            "stok": 0,
+            "harga_satuan": 120000.0
+        },
+        {
+            "sku": "BRG-004",
+            "nama_barang": "SSD NVMe 512GB",
+            "kategori": "Penyimpanan",
+            "stok": 4,
+            "harga_satuan": 650000.0
+        },
+        {
+            "sku": "BRG-005",
+            "nama_barang": "Keyboard Mechanical",
+            "kategori": "Aksesoris",
+            "stok": 22,
+            "harga_satuan": 350000.0
+        }
+    ]
+}
